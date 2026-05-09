@@ -65,7 +65,7 @@ export default function RomanticLovePage() {
   }, [])
 
   useEffect(() => {
-    const startDate = new Date('2025-01-01')
+    const startDate = new Date('2026-04-04')
     const now = new Date()
     const diff = Math.floor((now - startDate) / (1000 * 60 * 60 * 24))
     setDaysTogether(diff)
