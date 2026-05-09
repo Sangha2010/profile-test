@@ -247,7 +247,7 @@ export default function RomanticLovePage() {
         </div>
 
         <h1 className="bg-gradient-to-r from-pink-300 via-white to-purple-300 bg-clip-text text-6xl font-black text-transparent md:text-8xl">
-          //name ✨
+          Huyền Ly ✨
         </h1>
 
         <div className="mt-10 rounded-full border border-pink-400/20 bg-white/5 px-6 py-3 backdrop-blur-xl">
@@ -257,7 +257,7 @@ export default function RomanticLovePage() {
         </div>
 
         <p className="mt-8 max-w-3xl text-lg leading-relaxed text-pink-100/80 md:text-2xl">
-          “Người ta chỉ sống có một lần trên đời, nhưng nếu sống đúng, một lần là đủ.” — phương Tây
+          “Người ta chỉ sống có một lần trên đời, nhưng nếu sống đúng, một lần là đủ.” 
         </p>
 
         <div className="mt-12 flex flex-wrap items-center justify-center gap-6">
